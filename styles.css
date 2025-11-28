@@ -1,0 +1,102 @@
+/* =============== CUERPO PRINCIPAL =============== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+    /* Degradado rojo -> amarillo */
+    background: linear-gradient(135deg, #b30000, #ff4a00, #ffae00, #ffe066);
+    color: #ffffff;
+    text-align: center;
+    overflow-x: hidden;
+
+    /* Animación suave del degradado */
+    background-size: 300% 300%;
+    animation: bgMove 12s ease infinite;
+}
+
+/* Animación del fondo */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* =============== TITULO =============== */
+h1 {
+    font-size: 3rem;
+    margin-top: 80px;
+    animation: fadeIn 2s ease-in-out;
+    color: #fff7f0;
+}
+
+/* =============== TEXTO DE LA CARTA =============== */
+p {
+    width: 80%;
+    margin: 20px auto;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    animation: fadeIn 3s ease-in-out;
+    color: #fff7f7;
+}
+
+/* =============== CARTA =============== */
+.carta {
+    background: rgba(255, 230, 230, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 50px auto;
+    width: 85%;
+    max-width: 500px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    animation: slideUp 1.5s ease-out;
+}
+
+/* =============== BOTÓN =============== */
+button {
+    background: #cc0000;
+    color: white;
+    font-size: 1.3rem;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #e60000;
+    transform: scale(1.05);
+}
+
+/* =============== ANIMACIONES =============== */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* =============== CONFETI =============== */
+.confeti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255,255,255,0.9);
+    top: -10px;
+    animation: caer 3s linear infinite;
+    opacity: 0.9;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(120vh) rotate(360deg);
+    }
+}
